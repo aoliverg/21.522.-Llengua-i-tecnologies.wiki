@@ -188,7 +188,7 @@ Fixeu-vos també que pot fer servir diverses mesures. Pel nostre objectiu tindre
 
 Així, en les opcions de tria de mesura, podeu fer servir les següents:
 
-![](https://github.com/aoliverg/21.522.-Llengua-i-tecnologies/blob/main/Repte-5.-%E2%80%90-%C3%9As-de-ChatGPT-per-a-traduir-textos/imag.png)
+![](https://github.com/aoliverg/21.522.-Llengua-i-tecnologies/blob/main/Repte-5.-%E2%80%90-%C3%9As-de-ChatGPT-per-a-traduir-textos/image.png)
 
 I en la tria de fitxers (adaptant els noms si els teniu diferents):
 
