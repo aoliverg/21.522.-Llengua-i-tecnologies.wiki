@@ -172,13 +172,13 @@ En la memòria del repte comenteu què us ha semblat l'ús de ChatGPT o Google T
 
 En aquest apartat farem una avaluació de ChatGPT i comparació amb Google Translate en la direcció anglès - castellà. Podeu fer qualsevol altra direcció sempre que prepareu uns arxius d'avaluació, o bé fer la direcció anglès-castellà. Els arxius d'avaluació són simplement uns arxius que contenenen oracions (segments) en una llengua i un altre que conté les oracions (segments) traduïts a una altra llengua. Podeu agafar qualsevol text no gaire llarg i la seva traducció i preparar dos arxius, tenint cura que tinguin un segment per línia i que els dos arxius estiguin alineats línia a línia (que cada línia de l'original es correspongui a la lína de la traducció). Aquests arxius, a més, han d'estar en codificació UTF-8. Jo he preparat els arxius a partir d'uns textos de la ONU. Amb 25-50 oracions serà suficient (en avaluacions reals, anem a xifres de l'ordre d'un o dos milers).
 
-* arxiu original: [eval-eng.txt]()
-* arxiu amb les traduccions: [eval-spa.txt]()
+* arxiu original: [eval-eng.txt](https://github.com/aoliverg/21.522.-Llengua-i-tecnologies/blob/main/Repte-5.-%E2%80%90-%C3%9As-de-ChatGPT-per-a-traduir-textos/eval-eng.txt)
+* arxiu amb les traduccions: [eval-spa.txt](https://github.com/aoliverg/21.522.-Llengua-i-tecnologies/blob/main/Repte-5.-%E2%80%90-%C3%9As-de-ChatGPT-per-a-traduir-textos/eval-spa.txt)
 
 Ara traduïu els segments amb ChatGPT i amb Google Translate. És important mantenir el nombre de línies, per tant, a chatGPT poseu una pregunta com la següent: Can you translate the following English text into Spanish line by line? Els arxius traduïts automàticament seran les hipòtesis. Procureu fer aquesta part vosaltres mateixos, però si teniu dificultats, podeu descarregar els següents:
 
-* traducció amb chatGPT: [traduccioGoogleTranslate-spa.txt]() 
-* traducció amb Google Translate: [traduccioChatGPT-spa.txt]()
+* traducció amb chatGPT: [traduccioGoogleTranslate-spa.txt](https://github.com/aoliverg/21.522.-Llengua-i-tecnologies/blob/main/Repte-5.-%E2%80%90-%C3%9As-de-ChatGPT-per-a-traduir-textos/traduccioChatGPT-spa.txt) 
+* traducció amb Google Translate: [traduccioChatGPT-spa.txt](https://github.com/aoliverg/21.522.-Llengua-i-tecnologies/blob/main/Repte-5.-%E2%80%90-%C3%9As-de-ChatGPT-per-a-traduir-textos/traduccioGoogleTranslate-spa.txt)
  
 Ara ja podreu fer l'avaluació amb [MATEO]((https://mateo.ivdnt.org/) )
 
@@ -188,15 +188,15 @@ Fixeu-vos també que pot fer servir diverses mesures. Pel nostre objectiu tindre
 
 Així, en les opcions de tria de mesura, podeu fer servir les següents:
 
-image.png
+![](https://github.com/aoliverg/21.522.-Llengua-i-tecnologies/blob/main/Repte-5.-%E2%80%90-%C3%9As-de-ChatGPT-per-a-traduir-textos/imag.png)
 
 I en la tria de fitxers (adaptant els noms si els teniu diferents):
 
-image-1.png
+![](https://github.com/aoliverg/21.522.-Llengua-i-tecnologies/blob/main/Repte-5.-%E2%80%90-%C3%9As-de-ChatGPT-per-a-traduir-textos/image-1.png)
 
 Si ara feu clic a Evaluate MT obtindreu els resultats, que tindreu en diversos formats, entre ells:
 
-image-2.png
+![](https://github.com/aoliverg/21.522.-Llengua-i-tecnologies/blob/main/Repte-5.-%E2%80%90-%C3%9As-de-ChatGPT-per-a-traduir-textos/image-2.png)
 
 Exploreu els resultats que us ofereix i comenteu els resultats. Quin sistema funciona millor? Per poder comentar els resultats haureu de saber una mica més sobre les mesures emprades. Busqueu informació sobre aquestes mesures a Internet, però fixeu-vos molt bé en les fletxetes cap amunt en BLEU i chrF (indicant que quant més alta és aquesta mesura millor és la qualitat) i cap avall en TER (indicant que quant més baixa és aquesta mesura millor és la qualitat).
 
