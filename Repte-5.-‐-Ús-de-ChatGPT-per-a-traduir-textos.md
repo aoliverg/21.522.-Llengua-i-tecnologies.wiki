@@ -153,7 +153,7 @@ Copieu totes les preguntes i respostes amb ChatGPT a la memòria del repte i com
  
 ## 4.3. Lectura d'un text literari traduït amb ChatGPT
 
-En aquesta part avaluarem l'ús de ChatGPT i de Google Translate per a llegir un text literari en una llengua que no conegueu. Pels que no sabeu rus us proposo la següent obra: [Nos (El nas) de Gógol: Николай Васильевич Гоголь - Нос](http://az.lib.ru/g/gogolx_n_w/text_0100.shtml).  (si sabeu rus, busqueu alguna obra en una llengua que no conegueu, per exemple a Project Gutenberg
+En aquesta part avaluarem l'ús de ChatGPT i de Google Translate per a llegir un text literari en una llengua que no conegueu. Pels que no sabeu rus us proposo la següent obra: [Nos (El nas) de Gógol: Николай Васильевич Гоголь - Нос](http://az.lib.ru/g/gogolx_n_w/text_0100.shtml).  (si sabeu rus, busqueu alguna obra en una llengua que no conegueu, per exemple a [Project Gutenberg](https://www.gutenberg.org/).
 
 Traduïu paràgraf a paràgraf (o de dos en dos) amb ChatGPT i llegiu la traducció. És en general comprensible? No cal que poseu a la memòria totes les traduccións, però sí que de 5 paràgrafs (els que vulgueu) poseu la traducció de ChatGPT i de Google Translate i comenteu les principals diferències.
 
