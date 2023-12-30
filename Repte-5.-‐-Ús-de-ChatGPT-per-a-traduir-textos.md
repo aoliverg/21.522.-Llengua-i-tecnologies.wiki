@@ -14,7 +14,7 @@ Amr Hendy, Mohamed Abdelrehim, Amr Sharaf, Vikas Raunak, Mohamed Gabr, Hitokazu 
  
 # 3. Eines que farem servir en aquest repte
 
-En aquest repte farem servir les següents eines, totes accessibles des d'un navegador d'Internet sense necessita d'instal·lar res al teu ordinador:https://chat.openai.com Links to an 
+En aquest repte farem servir les següents eines, totes accessibles des d'un navegador d'Internet sense necessita d'instal·lar res al teu ordinador:
 
 * **ChatGPT** [https://chat.openai.com](https://chat.openai.com): Serà el sistema d'Intel·ligència artificial que farem servir. Farem servir la versió gratuïta. Per accedir-hi s'ha de fer click en el botó Log in i triar una de les opcions d'accés. Una bona opció és seleccionar Continue with Google i fer servir la vostra adreça de correu electrònic de la UOC.
 
@@ -45,10 +45,7 @@ Les peticions de l'usuari es poden fer en qualsevol llengua. En els exemples alt
 **ChatGPT**: Tens raó, em disculpo per la confusió. L'expressió "has begut oli" en català té un significat figurat que es pot traduir al castellà com "te has tragado el anzuelo" o "te has tomado el aceite". Aquestes expressions transmeten la idea que algú ha caigut en una trampa o ha estat enganyat.
 
 
-És correcte, ara? Verifiqueu-ho a Diccionari de sinònims de frases fetes de M.Teresa Espinal (https://dsff.uab.cat/
-Links to an external site.) o Paremiologia catalana comparada digital (https://pccd.dites.cat/
-
-Links to an external site.). Proveu amb alguna altra dita o expressió catalana.
+És correcte, ara? Verifiqueu-ho a Diccionari de sinònims de frases fetes de [M.Teresa Espinal](https://dsff.uab.cat/) o [Paremiologia catalana comparada digital](https://pccd.dites.cat/). Proveu amb alguna altra dita o expressió catalana.
 
  
 ## 4.2. Traducció d'oracions amb ChatGPT
