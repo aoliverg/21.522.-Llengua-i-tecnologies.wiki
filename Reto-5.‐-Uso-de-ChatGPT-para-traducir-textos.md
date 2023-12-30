@@ -88,7 +88,7 @@ Usuario: Pero esta oración no es neutra respecto al género.
 "Para ellas y ellos es más difícil encontrar un buen trabajo después de la universidad."
 
  
-** 4.3. Traducción de textos con ChatGPT
+## 4.3. Traducción de textos con ChatGPT
 
 A ChatGPT le podemos pedir que nos traduzca un determinado texto. Tened en cuenta que el texto no puede ser demasiado largo. Si se trata de un texto largo, enviadlo párrafo a párrafor, o dos o tres párrafos cada vez:
 
