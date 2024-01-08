@@ -129,9 +129,9 @@ El tipus d'interès ha estat caracteritzat com "un índex de la preferència... 
 
 Aquesta és la part de la que es generarà un document que es lliurarà, tal i com s'explica a l'aparta de Lliurament de l'activitat.
 
-## 4.1. Fer els exemples de l'apartat 3 i contestar les preguntes
+## 4.1. Fer els exemples de l'apartat 4 i contestar les preguntes
 
-Heu de seguir tots els exemples que hi ha a l'apartat anterior 3. Alguns exercicis preliminars i contestar les preguntes que hi ha.
+Heu de seguir tots els exemples que hi ha a l'apartat anterior 4. Alguns exercicis preliminars i contestar les preguntes que hi ha.
 
  
 ## 4.2. Traducció de text amb un glossari
