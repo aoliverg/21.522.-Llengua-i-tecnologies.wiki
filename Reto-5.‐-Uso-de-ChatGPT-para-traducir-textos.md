@@ -133,13 +133,13 @@ El tipo de interés se ha caracterizado como "un índice de la preferencia... po
 
 Esta es la parte práctica de la que se generará un documento que se entregará, tal y como se explica en el apartado Entrega de la actividad.
 
-## 4.1. Realizar los ejemplos del apartado 3 y contestar las preguntas
+## 4.1. Realizar los ejemplos del apartado 4 y contestar las preguntas
 
-Tienes que seguir todos los ejemplos del apartado 3. Algunos ejercicios preliminares y contestar a las preguntas que hay.
+Tienes que seguir todos los ejemplos del apartado 4. Algunos ejercicios preliminares y contestar a las preguntas que hay.
 
 ## 4.2. Traducción de texto con un glosario
 
-Aquí replicaremos el apartado 4.2. Traducción de textos con ChatGPT pero con un texto que seleccionaras de la WIkipedia en cualquier lengua (meos el español) y traducirás al español. Sigue los siguientes pasos:
+Aquí replicaremos el apartado 4.3. Traducción de textos con ChatGPT pero con un texto que seleccionaras de la WIkipedia en cualquier lengua (menos el español) y traducirás al español. Sigue los siguientes pasos:
 
 1. Escoje una lengua cualquiera (menos el español) de la WIkipedia y que conozcas un poco.
 
